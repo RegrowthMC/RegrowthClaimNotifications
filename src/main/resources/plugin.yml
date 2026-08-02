@@ -2,4 +2,4 @@ name: RegrowthClaimNotifications
 version: ${version}+${commit}
 main: org.lushplugins.regrowthclaimnotifications.RegrowthClaimNotifications
 api-version: '1.21'
-github-repo: ProjectOwner/RegrowthClaimNotifications
+github-repo: RegrowthMC/RegrowthClaimNotifications
