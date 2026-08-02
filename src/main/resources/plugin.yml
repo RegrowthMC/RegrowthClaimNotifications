@@ -1,5 +1,5 @@
-name: ProjectName
+name: RegrowthClaimNotifications
 version: ${version}+${commit}
-main: org.lushplugins.projectname.ProjectName
+main: org.lushplugins.regrowthclaimnotifications.RegrowthClaimNotifications
 api-version: '1.21'
-github-repo: ProjectOwner/ProjectName
+github-repo: RegrowthMC/RegrowthClaimNotifications
