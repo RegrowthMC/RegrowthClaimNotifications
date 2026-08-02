@@ -15,15 +15,18 @@ repositories {
     mavenCentral()
     maven("https://oss.sonatype.org/content/groups/public/")
     maven("https://repo.papermc.io/repository/maven-public/") // Paper
+    maven("https://repo.william278.net/releases") // HuskClaims
+    maven("https://repo.lushplugins.org/snapshots/") // LushLib
 }
 
 dependencies {
     // Dependencies
     compileOnly("io.papermc.paper:paper-api:26.1.2.build.72-stable")
-
-    // Soft Dependencies
+    compileOnly("net.william278.huskclaims:huskclaims-bukkit:1.5.9")
 
     // Libraries
+    implementation("org.lushplugins.lushlib:utils:1.0.0")
+    implementation("org.lushplugins.chatcolorhandler:paper:8.1.1")
 }
 
 java {
