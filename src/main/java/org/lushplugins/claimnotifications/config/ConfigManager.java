@@ -1,12 +1,12 @@
 package org.lushplugins.claimnotifications.config;
 
+import net.kyori.adventure.text.minimessage.MiniMessage;
 import org.bukkit.Material;
 import org.bukkit.Registry;
 import org.bukkit.command.CommandSender;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
-import org.lushplugins.chatcolorhandler.paper.PaperColor;
 import org.lushplugins.claimnotifications.RegrowthClaimNotifications;
 import org.lushplugins.lushlib.utils.registry.RegistryUtils;
 
@@ -63,10 +63,11 @@ public class ConfigManager {
     }
 
     public void sendMessage(CommandSender receiver, TriggerType type) {
-        PaperColor.handler().sendMessage(receiver, this.getMessage(type));
+        receiver.sendMessage(MiniMessage.miniMessage().deserialize(getMessage(type)));
     }
 
     public void sendActionBarMessage(Player receiver, TriggerType type, Function<String, String> mapper) {
-        PaperColor.handler().sendActionBarMessage(receiver, mapper.apply(this.getMessage(type)));
+        String message = mapper.apply(getMessage(type));
+        receiver.sendActionBar(MiniMessage.miniMessage().deserialize(message));
     }
 }

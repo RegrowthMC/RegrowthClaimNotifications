@@ -1,8 +1,10 @@
 package org.lushplugins.claimnotifications;
 
+import org.lushplugins.claimnotifications.command.ClaimNotificationsCommand;
 import org.lushplugins.claimnotifications.config.ConfigManager;
 import org.lushplugins.claimnotifications.listener.BlockListener;
 import org.lushplugins.lushlib.utils.plugin.SpigotPlugin;
+import revxrsal.commands.bukkit.BukkitLamp;
 
 public final class RegrowthClaimNotifications extends SpigotPlugin {
     private static RegrowthClaimNotifications plugin;
@@ -20,6 +22,10 @@ public final class RegrowthClaimNotifications extends SpigotPlugin {
         this.configManager.reload();
 
         registerListener(new BlockListener());
+
+        BukkitLamp.builder(this)
+            .build()
+            .register(new ClaimNotificationsCommand());
     }
 
     public ConfigManager getConfigManager() {
