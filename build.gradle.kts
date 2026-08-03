@@ -22,7 +22,7 @@ repositories {
 dependencies {
     // Dependencies
     compileOnly("io.papermc.paper:paper-api:26.1.2.build.72-stable")
-    compileOnly("net.william278.huskclaims:huskclaims-bukkit:1.5.9")
+    compileOnly("net.william278.huskclaims:huskclaims-bukkit:1.5.10")
 
     // Libraries
     implementation("org.lushplugins.lushlib:utils:1.0.0")
