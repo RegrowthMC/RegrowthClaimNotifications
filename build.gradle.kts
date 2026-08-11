@@ -25,7 +25,7 @@ dependencies {
     compileOnly("net.william278.huskclaims:huskclaims-bukkit:1.5.9")
 
     // Libraries
-    implementation("org.lushplugins.lushlib:utils:1.0.0")
+    implementation("org.lushplugins.lushlib:utils:1.0.1")
     implementation("io.github.revxrsal:lamp.common:4.0.0-rc.17")
     implementation("io.github.revxrsal:lamp.bukkit:4.0.0-rc.17")
 }
